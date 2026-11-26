@@ -3,7 +3,8 @@
 > **222 页中文 PPT 版式素材**，覆盖科研学术、项目汇报、年终总结、规划路线图、图表分析、团队人物、目录页。
 > 每一页都是**可编辑的 `.pptx`**：文字是原生文本框，色块、箭头、图标是原生形状，打开就能改字改色——不是把原图整张贴进去。
 >
-> 全部免费，按页下载。本仓库直接提供 **24 页精选素材**（原图 + 成品 + 预览），完整 222 页目录见文末，可在线单页下载。
+> 全部免费，按页下载。本仓库直接提供 **30 页精选素材**（原图 + 成品 + 预览），完整 222 页目录见文末，可在线单页下载。
+> 最近更新：2026-11-26，新增 6 页（AI学术研究辅助平台架构图、年中复盘Q3执行路线图模板 20 半年度经营总览仪表盘01、高效的项目启动会模板（ppt） · 第05页 等）。
 
 <table>
 <tr>
@@ -22,14 +23,14 @@
 
 | 分类 | 页数 | 精选 | 适合场景 |
 |---|---:|---:|---|
-| [科研学术](#科研学术) | 53 | 5 | 开题报告、论文框架、机制图、学术汇报 |
-| [项目汇报](#项目汇报) | 83 | 3 | 项目启动、项目章程、进度与状态报告、复盘 |
-| [年终总结](#年终总结) | 52 | 3 | 年度总结、年中复盘、经营分析、商务汇报 |
+| [科研学术](#科研学术) | 53 | 7 | 开题报告、论文框架、机制图、学术汇报 |
+| [项目汇报](#项目汇报) | 83 | 5 | 项目启动、项目章程、进度与状态报告、复盘 |
+| [年终总结](#年终总结) | 52 | 5 | 年度总结、年中复盘、经营分析、商务汇报 |
 | [规划路线图](#规划路线图) | 12 | 4 | 年度规划、OKR、目标拆解、产品路线图 |
 | [图表分析](#图表分析) | 5 | 3 | SWOT、竞品矩阵、流程图、GRAI 复盘 |
 | [团队人物](#团队人物) | 9 | 3 | 核心团队、成员介绍、负责人分工 |
 | [目录页](#目录页) | 8 | 3 | 各种风格的目录 / 章节过渡页 |
-| **合计** | **222** | **24** | |
+| **合计** | **222** | **30** | |
 
 ## 怎么用
 
@@ -70,10 +71,16 @@
 | 目录页 | 学术风目录页医疗PPT | [原图](materials/%E7%9B%AE%E5%BD%95%E9%A1%B5/54_%E5%AD%A6%E6%9C%AF%E9%A3%8E%E7%9B%AE%E5%BD%95%E9%A1%B5%E5%8C%BB%E7%96%97PPT/%E5%8E%9F%E5%9B%BE.jpg) · [PPTX](materials/%E7%9B%AE%E5%BD%95%E9%A1%B5/54_%E5%AD%A6%E6%9C%AF%E9%A3%8E%E7%9B%AE%E5%BD%95%E9%A1%B5%E5%8C%BB%E7%96%97PPT/%E6%88%90%E5%93%81.pptx) · [预览](materials/%E7%9B%AE%E5%BD%95%E9%A1%B5/54_%E5%AD%A6%E6%9C%AF%E9%A3%8E%E7%9B%AE%E5%BD%95%E9%A1%B5%E5%8C%BB%E7%96%97PPT/%E6%88%90%E5%93%81%E9%A2%84%E8%A7%88.jpg) |
 | 目录页 | 极简风图标模块结构目录页能源PPT | [原图](materials/%E7%9B%AE%E5%BD%95%E9%A1%B5/49_%E6%9E%81%E7%AE%80%E9%A3%8E%E5%9B%BE%E6%A0%87%E6%A8%A1%E5%9D%97%E7%BB%93%E6%9E%84%E7%9B%AE%E5%BD%95%E9%A1%B5%E8%83%BD%E6%BA%90PPT/%E5%8E%9F%E5%9B%BE.jpg) · [PPTX](materials/%E7%9B%AE%E5%BD%95%E9%A1%B5/49_%E6%9E%81%E7%AE%80%E9%A3%8E%E5%9B%BE%E6%A0%87%E6%A8%A1%E5%9D%97%E7%BB%93%E6%9E%84%E7%9B%AE%E5%BD%95%E9%A1%B5%E8%83%BD%E6%BA%90PPT/%E6%88%90%E5%93%81.pptx) · [预览](materials/%E7%9B%AE%E5%BD%95%E9%A1%B5/49_%E6%9E%81%E7%AE%80%E9%A3%8E%E5%9B%BE%E6%A0%87%E6%A8%A1%E5%9D%97%E7%BB%93%E6%9E%84%E7%9B%AE%E5%BD%95%E9%A1%B5%E8%83%BD%E6%BA%90PPT/%E6%88%90%E5%93%81%E9%A2%84%E8%A7%88.jpg) |
 | 目录页 | 渐变风工业PPT目录页 | [原图](materials/%E7%9B%AE%E5%BD%95%E9%A1%B5/51_%E6%B8%90%E5%8F%98%E9%A3%8E%E5%B7%A5%E4%B8%9APPT%E7%9B%AE%E5%BD%95%E9%A1%B5/%E5%8E%9F%E5%9B%BE.jpg) · [PPTX](materials/%E7%9B%AE%E5%BD%95%E9%A1%B5/51_%E6%B8%90%E5%8F%98%E9%A3%8E%E5%B7%A5%E4%B8%9APPT%E7%9B%AE%E5%BD%95%E9%A1%B5/%E6%88%90%E5%93%81.pptx) · [预览](materials/%E7%9B%AE%E5%BD%95%E9%A1%B5/51_%E6%B8%90%E5%8F%98%E9%A3%8E%E5%B7%A5%E4%B8%9APPT%E7%9B%AE%E5%BD%95%E9%A1%B5/%E6%88%90%E5%93%81%E9%A2%84%E8%A7%88.jpg) |
+| 科研学术 | AI学术研究辅助平台架构图 | [原图](materials/%E7%A7%91%E7%A0%94%E5%AD%A6%E6%9C%AF/69_AI%E5%AD%A6%E6%9C%AF%E7%A0%94%E7%A9%B6%E8%BE%85%E5%8A%A9%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84%E5%9B%BE/%E5%8E%9F%E5%9B%BE.jpg) · [PPTX](materials/%E7%A7%91%E7%A0%94%E5%AD%A6%E6%9C%AF/69_AI%E5%AD%A6%E6%9C%AF%E7%A0%94%E7%A9%B6%E8%BE%85%E5%8A%A9%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84%E5%9B%BE/%E6%88%90%E5%93%81.pptx) · [预览](materials/%E7%A7%91%E7%A0%94%E5%AD%A6%E6%9C%AF/69_AI%E5%AD%A6%E6%9C%AF%E7%A0%94%E7%A9%B6%E8%BE%85%E5%8A%A9%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84%E5%9B%BE/%E6%88%90%E5%93%81%E9%A2%84%E8%A7%88.jpg) |
+| 项目汇报 | 年中复盘Q3执行路线图模板 20 半年度经营总览仪表盘01 | [原图](materials/%E9%A1%B9%E7%9B%AE%E6%B1%87%E6%8A%A5/149_%E5%B9%B4%E4%B8%AD%E5%A4%8D%E7%9B%98Q3%E6%89%A7%E8%A1%8C%E8%B7%AF%E7%BA%BF%E5%9B%BE%E6%A8%A1%E6%9D%BF_20_%E5%8D%8A%E5%B9%B4%E5%BA%A6%E7%BB%8F%E8%90%A5%E6%80%BB%E8%A7%88%E4%BB%AA%E8%A1%A8%E7%9B%9801/%E5%8E%9F%E5%9B%BE.jpg) · [PPTX](materials/%E9%A1%B9%E7%9B%AE%E6%B1%87%E6%8A%A5/149_%E5%B9%B4%E4%B8%AD%E5%A4%8D%E7%9B%98Q3%E6%89%A7%E8%A1%8C%E8%B7%AF%E7%BA%BF%E5%9B%BE%E6%A8%A1%E6%9D%BF_20_%E5%8D%8A%E5%B9%B4%E5%BA%A6%E7%BB%8F%E8%90%A5%E6%80%BB%E8%A7%88%E4%BB%AA%E8%A1%A8%E7%9B%9801/%E6%88%90%E5%93%81.pptx) · [预览](materials/%E9%A1%B9%E7%9B%AE%E6%B1%87%E6%8A%A5/149_%E5%B9%B4%E4%B8%AD%E5%A4%8D%E7%9B%98Q3%E6%89%A7%E8%A1%8C%E8%B7%AF%E7%BA%BF%E5%9B%BE%E6%A8%A1%E6%9D%BF_20_%E5%8D%8A%E5%B9%B4%E5%BA%A6%E7%BB%8F%E8%90%A5%E6%80%BB%E8%A7%88%E4%BB%AA%E8%A1%A8%E7%9B%9801/%E6%88%90%E5%93%81%E9%A2%84%E8%A7%88.jpg) |
+| 项目汇报 | 高效的项目启动会模板（ppt） · 第05页 | [原图](materials/%E9%A1%B9%E7%9B%AE%E6%B1%87%E6%8A%A5/036_%E9%AB%98%E6%95%88%E7%9A%84%E9%A1%B9%E7%9B%AE%E5%90%AF%E5%8A%A8%E4%BC%9A%E6%A8%A1%E6%9D%BF%EF%BC%88ppt%EF%BC%89_p05/%E5%8E%9F%E5%9B%BE.jpg) · [PPTX](materials/%E9%A1%B9%E7%9B%AE%E6%B1%87%E6%8A%A5/036_%E9%AB%98%E6%95%88%E7%9A%84%E9%A1%B9%E7%9B%AE%E5%90%AF%E5%8A%A8%E4%BC%9A%E6%A8%A1%E6%9D%BF%EF%BC%88ppt%EF%BC%89_p05/%E6%88%90%E5%93%81.pptx) · [预览](materials/%E9%A1%B9%E7%9B%AE%E6%B1%87%E6%8A%A5/036_%E9%AB%98%E6%95%88%E7%9A%84%E9%A1%B9%E7%9B%AE%E5%90%AF%E5%8A%A8%E4%BC%9A%E6%A8%A1%E6%9D%BF%EF%BC%88ppt%EF%BC%89_p05/%E6%88%90%E5%93%81%E9%A2%84%E8%A7%88.jpg) |
+| 年终总结 | 年终总结数据可视化PPT模板 · 第10页 | [原图](materials/%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93/012_%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93%E6%95%B0%E6%8D%AE%E5%8F%AF%E8%A7%86%E5%8C%96PPT%E6%A8%A1%E6%9D%BF_p10/%E5%8E%9F%E5%9B%BE.jpg) · [PPTX](materials/%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93/012_%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93%E6%95%B0%E6%8D%AE%E5%8F%AF%E8%A7%86%E5%8C%96PPT%E6%A8%A1%E6%9D%BF_p10/%E6%88%90%E5%93%81.pptx) · [预览](materials/%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93/012_%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93%E6%95%B0%E6%8D%AE%E5%8F%AF%E8%A7%86%E5%8C%96PPT%E6%A8%A1%E6%9D%BF_p10/%E6%88%90%E5%93%81%E9%A2%84%E8%A7%88.jpg) |
+| 年终总结 | 年终总结数据可视化PPT模板 · 第03页 | [原图](materials/%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93/005_%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93%E6%95%B0%E6%8D%AE%E5%8F%AF%E8%A7%86%E5%8C%96PPT%E6%A8%A1%E6%9D%BF_p03/%E5%8E%9F%E5%9B%BE.jpg) · [PPTX](materials/%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93/005_%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93%E6%95%B0%E6%8D%AE%E5%8F%AF%E8%A7%86%E5%8C%96PPT%E6%A8%A1%E6%9D%BF_p03/%E6%88%90%E5%93%81.pptx) · [预览](materials/%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93/005_%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93%E6%95%B0%E6%8D%AE%E5%8F%AF%E8%A7%86%E5%8C%96PPT%E6%A8%A1%E6%9D%BF_p03/%E6%88%90%E5%93%81%E9%A2%84%E8%A7%88.jpg) |
+| 科研学术 | 开题报告结构模板01 | [原图](materials/%E7%A7%91%E7%A0%94%E5%AD%A6%E6%9C%AF/83_%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A%E7%BB%93%E6%9E%84%E6%A8%A1%E6%9D%BF01/%E5%8E%9F%E5%9B%BE.jpg) · [PPTX](materials/%E7%A7%91%E7%A0%94%E5%AD%A6%E6%9C%AF/83_%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A%E7%BB%93%E6%9E%84%E6%A8%A1%E6%9D%BF01/%E6%88%90%E5%93%81.pptx) · [预览](materials/%E7%A7%91%E7%A0%94%E5%AD%A6%E6%9C%AF/83_%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A%E7%BB%93%E6%9E%84%E6%A8%A1%E6%9D%BF01/%E6%88%90%E5%93%81%E9%A2%84%E8%A7%88.jpg) |
 
 ## 完整目录（222 页）
 
-> ★ = 仓库内提供文件；其余条目链接到 [image2ppt.asia 素材区](https://image2ppt.asia/#matWrap)的单页下载接口，免登录。
+> ★ = 仓库内提供文件；其余条目链接到 [image2ppt.asia 素材区](https://image2ppt.asia/?utm_source=github&utm_medium=materials#matWrap)的单页下载接口，免登录。
 
 ### 科研学术
 
